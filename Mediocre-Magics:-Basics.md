@@ -39,4 +39,5 @@ Spells are a bit more simple. they work on a stacking system. they work on a sim
 [Here](https://youtu.be/8mBJitbyhHE?sir=https://youtu.be/8mBJitbyhHE?si=F2IhsbM9R0vtNlLH&amp;t=235EhF2IhsbM9R0vtNlLH&amp;t=235) is a youtube video of me going over most of the enchantments, although do keep in mind that it doesn't have any of the newer ones from massive update part 1  and 2
 
 _**I want More info! where do i find that?**_
-[placeholder imbed 1]
+
+[Click here for more!](https://github.com/Bro-Omg56977/saturated_truedev/wiki/Mediocre-Magics:-What'cha-looking-for%3F)
